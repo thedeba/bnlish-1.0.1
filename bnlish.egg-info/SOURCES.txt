@@ -1,0 +1,15 @@
+MANIFEST.in
+README.md
+requirements.txt
+setup.py
+banglish/__init__.py
+banglish/constants.py
+banglish/mappings.py
+banglish/translator.py
+banglish/utils.py
+bnlish.egg-info/PKG-INFO
+bnlish.egg-info/SOURCES.txt
+bnlish.egg-info/dependency_links.txt
+bnlish.egg-info/requires.txt
+bnlish.egg-info/top_level.txt
+tests/test_translator.py
